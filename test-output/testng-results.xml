@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-24T16:26:39 IST" name="Suite" finished-at="2026-04-24T16:27:26 IST" duration-ms="46455">
+    <groups>
+    </groups>
+    <test started-at="2026-04-24T16:26:39 IST" name="Test" finished-at="2026-04-24T16:27:26 IST" duration-ms="46455">
+      <class name="tests.TripCostTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TripCostTest@748741cb]" started-at="2026-04-24T16:26:39 IST" name="setup" finished-at="2026-04-24T16:26:42 IST" duration-ms="2859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="completeTripFlow()[pri:0, instance:tests.TripCostTest@748741cb]" started-at="2026-04-24T16:26:42 IST" name="completeTripFlow" finished-at="2026-04-24T16:27:22 IST" duration-ms="39628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeTripFlow -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:tests.TripCostTest@748741cb]" started-at="2026-04-24T16:27:22 IST" name="quitDriver" finished-at="2026-04-24T16:27:26 IST" duration-ms="3923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+      </class> <!-- tests.TripCostTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
